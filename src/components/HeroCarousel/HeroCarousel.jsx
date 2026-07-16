@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { ChevronLeft, ChevronRight } from "lucide-react";
 
 const slides = [
   {
@@ -38,7 +39,16 @@ const HeroCarousel = () => {
   };
 
   return (
-    <div className="relative w-full h-[500px] overflow-hidden rounded-3xl shadow-2xl">
+    <div className="    relative
+    w-full
+    max-w-xl
+    h-65
+    sm:h-87.5
+    md:h-105
+    lg:h-125
+    overflow-hidden
+    rounded-3xl
+    shadow-2xl">
 
       {/* Contenedor que se desliza */}
       <div
@@ -53,32 +63,50 @@ const HeroCarousel = () => {
             className={`min-w-full h-full bg-gradient-to-br ${slide.color}
             flex items-center justify-center`}
           >
-            <h2 className="text-white text-5xl font-bold">
+            <h2 className="text-white text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold  ">
               {slide.title}
             </h2>
           </div>
         ))}
       </div>
 
-      {/* Flecha izquierda */}
-      <button
-        onClick={prevSlide}
-        className="absolute left-5 top-1/2 -translate-y-1/2
-        w-12 h-12 rounded-full bg-white/80 hover:bg-white
-        shadow-lg transition"
-      >
-        ←
-      </button>
+{/* Flecha izquierda */}
+<button
+  onClick={prevSlide}
+  className="
+    absolute left-3 sm:left-5 top-1/2 -translate-y-1/2
+    w-10 h-10 sm:w-12 sm:h-12
+    rounded-full
+    bg-white/90
+    hover:bg-white
+    shadow-lg
+    transition-all
+    duration-300
+    hover:scale-110
+    flex items-center justify-center
+  "
+>
+  <ChevronLeft size={24} className="text-[#1A237E]" />
+</button>
 
-      {/* Flecha derecha */}
-      <button
-        onClick={nextSlide}
-        className="absolute right-5 top-1/2 -translate-y-1/2
-        w-12 h-12 rounded-full bg-white/80 hover:bg-white
-        shadow-lg transition"
-      >
-        →
-      </button>
+{/* Flecha derecha */}
+<button
+  onClick={nextSlide}
+  className="
+    absolute right-3 sm:right-5 top-1/2 -translate-y-1/2
+    w-10 h-10 sm:w-12 sm:h-12
+    rounded-full
+    bg-white/90
+    hover:bg-white
+    shadow-lg
+    transition-all
+    duration-300
+    hover:scale-110
+    flex items-center justify-center
+  "
+>
+  <ChevronRight size={24} className="text-[#1A237E]" />
+</button>
 
       {/* Indicadores */}
       <div className="absolute bottom-6 left-1/2 -translate-x-1/2 flex gap-3">

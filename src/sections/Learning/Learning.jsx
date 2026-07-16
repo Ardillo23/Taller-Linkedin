@@ -9,12 +9,6 @@ import {
 
 const Learning = () => {
   const cards = [
-  // {
-  //   icon: UserRound,
-  //   title: "Crear un perfil",
-  //   description:
-  //     "Aprende a construir un perfil profesional que destaque tus habilidades.",
-  // },
     {
     icon: TrendingUp,
     title: "Potenciar tu perfil",
@@ -49,7 +43,7 @@ const Learning = () => {
           {cards.map((card, index) => (
             <div
               key={index}
-              className="bg-white border border-gray-100 rounded-3xl p-8 hover:shadow-2xl hover:-translate-y-2 transition-all duration-300"
+              className="bg-white border border-gray-100 rounded-3xl p-6 md:p-8 hover:shadow-2xl hover:-translate-y-2 transition-all duration-300"
             >
   <div className="mb-6">
 
@@ -65,7 +59,7 @@ const Learning = () => {
 
 </div>
 
-              <h3 className="text-2xl font-semibold text-gray-900 mb-4">
+              <h3 className="text-xl md:text-2xl font-semibold text-gray-900 mb-4">
                 {card.title}
               </h3>
 

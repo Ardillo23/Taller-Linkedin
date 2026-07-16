@@ -3,10 +3,11 @@ import Hero from "./sections/Hero/Hero";
 import Learning from "./sections/Learning/Learning";
 import EventInfo from "./sections/EventInfo/EventInfo";
 import Instructor from "./sections/Instructor/Instructor";
+import Interpreter from "./sections/Interpreter/Interpreter";
 import Accessibility from "./sections/Accessibility/Accessibility";
 import FAQ from "./sections/FAQ/FAQ";
 import Footer from "./components/Footer/Footer";
-import FloatingSocials from "./components/FloatingSocials/FloatingSocials";
+import FloatingSocials from "./components/FloatingButton/FloatingButton";
 
 function App() {
   return (
@@ -16,6 +17,7 @@ function App() {
       <Learning />
       <EventInfo />
       <Instructor/>
+      <Interpreter />
       <Accessibility />
       <FAQ />
       <Footer  />

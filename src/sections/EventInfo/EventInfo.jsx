@@ -47,28 +47,28 @@ const EventInfo = () => {
           subtitle="Todo lo que necesitas saber antes de participar."
         />
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-5 gap-6">
+        <div className="grid grid-cols-2 lg:grid-cols-5 gap-4 md:gap-6">
 
           {info.map((item, index) => (
             <div
               key={index}
-              className="bg-white rounded-3xl p-8 border border-gray-100 hover:shadow-xl transition"
+              className="bg-white rounded-3xl p-5 md:p-8p-8 border border-gray-100 hover:shadow-xl transition"
             >
 
-              <div className="w-16 h-16 rounded-2xl bg-blue-100 flex items-center justify-center mb-6">
+              <div className="w-12 h-12 md:w-16 md:h-16 rounded-2xl bg-blue-100 flex items-center justify-center mb-6">
 
                 <item.icon
-                  size={30}
+                  size={26}
                   className="text-[#1A23E7]"
                 />
 
               </div>
 
-              <h3 className="font-semibold text-gray-800">
+              <h3 className="text-sm md:text-base font-semibold text-gray-800">
                 {item.title}
               </h3>
 
-              <p className="mt-2 text-gray-500">
+              <p className="mt-2 text-sm md:text-base text-gray-500">
                 {item.value}
               </p>
 
