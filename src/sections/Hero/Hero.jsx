@@ -14,27 +14,27 @@ const Hero = () => {
 
           <div className="text-center lg:text-left">
             <span
-  className="
-  mt-6
-  inline-block
-  bg-blue-100
-  text-[#1a237e]
-  px-4
-  py-2
-  rounded-full
-  font-bold
-  text-lg
-  sm:text-xl
-  lg:text-2xl
+              className="
+              mt-6
+              inline-block
+             bg-blue-100
+             text-[#1a237e]
+              px-4
+              py-2
+              rounded-full
+              font-bold
+              text-lg
+              sm:text-xl
+              lg:text-2xl
 "
->
+            >
               Taller Online
             </span>
 
             <h1
               className="mt-6 text-4xl
-sm:text-5xl
-lg:text-6xl font-bold leading-tight text-[#1a237e]"
+              sm:text-5xl
+              lg:text-6xl font-bold leading-tight text-[#1a237e]"
             >
               Potencia tu perfil
               <br />
@@ -43,8 +43,8 @@ lg:text-6xl font-bold leading-tight text-[#1a237e]"
 
             <p
               className="mt-6 text-gray-600 text-base
-sm:text-lg
-lg:text-xl font-bold"
+              sm:text-lg
+              lg:text-xl font-bold"
             >
               Dirigido a personas en situacion de discapacidad y
               Neurodivergencias
@@ -52,8 +52,8 @@ lg:text-xl font-bold"
 
             <p
               className="mt-6 text-gray-600 text-base
-sm:text-lg
-lg:text-xl"
+              sm:text-lg
+              lg:text-xl"
             >
               Aprende a potenciar un perfil profesional, ampliar tu red de
               contactos y descubrir nuevas oportunidades laborales.
